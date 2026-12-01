@@ -1,0 +1,202 @@
+# Clipping agency blueprint: Middle East and Asia-Oceania
+
+As of 1 Dec 2026
+
+A 3-person clipping and satellite-page agency, selling to creators in the Middle East and Asia-Oceania. Start with English-speaking markets that pay well (UAE, Australia, Singapore), then add Arabic and Southeast Asian creators.
+
+## Set up now (days 1–3)
+
+Done by day 3, so outreach starts on day 4. Company registration and GST take longer: start them on day 1 and sell while they run.
+
+**Company**
+
+- [ ] Partner term sheet signed by day 2 (equity, vesting, roles, hours, exit); full agreement before the first client pays
+- [ ] Company registration started (LLP or private limited); business bank account applied for
+- [ ] CA call held: GST, LUT, and how to invoice before registration is done
+- [ ] A way to take USD payments, agreed with the CA (Stripe, Wise or PayPal)
+
+**Brand and sales**
+
+- [ ] Name picked; domain and Instagram, X and LinkedIn handles secured
+- [ ] Logo, colours, one-page website, one-pager PDF, 5-slide pitch deck
+- [ ] Business email, WhatsApp Business number, 15-minute Calendly call
+- [ ] Creator tracker sheet: lists, outreach log, replies, clients
+- [ ] Outreach templates in English (Arabic later), approved by all three
+
+**Delivery**
+
+- [ ] Contract and invoice templates
+- [ ] Edit style guide and caption templates (English and Arabic)
+- [ ] Buffer account and client dashboard template
+- [ ] Two showcase pages live, posting sample clips daily as proof
+
+## The model
+
+We clip a creator's videos and post them every day on pages we run for them, so their content reaches a lot more people.
+
+- Clips go out daily on Instagram pages built for each client; add TikTok, Snapchat or YouTube Shorts where a market lives there.
+- Every clip points back to the creator's main channel.
+- Monthly plans, month to month. The first month is paid up front; no free trial.
+- Every client gets a live dashboard and a monthly results review.
+- Target creators with a business behind the channel: courses, coaching, community, sponsors. Skip creators with millions of followers.
+
+## Markets
+
+Phase 1 is UAE, Australia/New Zealand and Singapore: English works there, and creators have the budget.
+
+| Market | Creators to target | Main platforms | Language | Phase |
+| --- | --- | --- | --- | --- |
+| UAE | Business, real estate, finance, tech, fitness, podcasts | Instagram, TikTok, Snapchat, YouTube Shorts | English, Arabic | 1 |
+| Australia, New Zealand | Podcasts, business, finance, fitness, tech | Instagram, TikTok, YouTube Shorts | English | 1 |
+| Singapore | Finance, tech, business, education | Instagram, TikTok, YouTube Shorts | English | 1 |
+| Saudi Arabia, Qatar, Kuwait | Business, self-improvement, faith, podcasts | Snapchat, TikTok, Instagram, YouTube | Arabic (Gulf) | 2 |
+| Malaysia | Business, finance, education, faith | TikTok, Instagram, YouTube Shorts | English, Malay | 2 |
+| Philippines, Indonesia | Education, business, finance | TikTok, Facebook, Instagram, YouTube | English, Tagalog, Bahasa | 3 |
+
+- Time zones suit a team in India: the Gulf is 1.5 hours behind IST, Singapore 2.5 hours ahead, Sydney 4.5–5.5 hours ahead.
+- Plan around Ramadan (around Feb–Mar 2027) and Gulf weekends: Sat–Sun in the UAE, Fri–Sat in Saudi Arabia.
+- Arabic clips need native-speaker captions in right-to-left layout, not machine translation.
+
+## Team of 3
+
+Each founder owns one part of the business end to end.
+
+| Role | Owns |
+| --- | --- |
+| Sales and growth | Creator lists, outreach, sales calls, pricing, client relationships |
+| Production | Clipping, edit styles, captions (including Arabic), quality checks |
+| Distribution and ops | Satellite pages, posting schedule, dashboard, monthly reports, invoices, tools |
+
+- One founder (or a freelancer) should be a native Arabic speaker before Phase 2.
+
+**Workload split**
+
+The three roles do not carry equal work. Production grows with every client, Sales peaks before the first client, and Ops stays steady.
+
+| Stage | Sales | Production | Ops |
+| --- | --- | --- | --- |
+| Days 1–7, no clients | Heavy: lists, 60 messages a day, calls | Heavy on days 2–3 (60–90 sample clips for 30 creators), then light | Medium: setup, showcase pages, tracker |
+| 1–3 clients | Medium: follow-ups, day-30 reviews | Heavy: 120–360 clips a month per client | Medium: posting, dashboards, invoices |
+| 4+ clients | Medium | Over capacity without help | Medium |
+
+Assumption to test: one clip takes 15–20 minutes to pick, cut and caption. That makes one Starter client 30–40 hours a month, so one full-time editor tops out at about 4 Starter clients.
+
+- Everyone clips. Production sets the style and checks every clip; Sales and Ops each take a fixed daily share once the first client signs.
+- Hire the first freelance editor at client 3, paid per clip.
+- Log hours per founder each week in the tracker; rebalance every week.
+- Equity and draws follow committed hours, not an automatic equal three-way split.
+
+## Plans and pricing
+
+Three plans: full price in Phase 1 markets, a lower price in Phase 2–3 markets.
+
+| Plan | Clips a month | Pages | UAE, Gulf, AU/NZ, Singapore (USD/month) | Malaysia, Philippines, Indonesia (USD/month) |
+| --- | --- | --- | --- | --- |
+| Starter | 120 | 2 | $1,499 | $699 |
+| Growth | 240 | 4 | $2,499 | $1,199 |
+| Scale | 360+ | 6+ | $3,999+ | $1,899+ |
+
+- These are starting prices to test on the first 10 sales calls, not researched market rates. Adjust after that.
+- Bill in USD; offer AED, AUD or SGD invoices on request.
+- Arabic or bilingual captions are included in Gulf plans, not sold as an extra.
+
+## Pricing study
+
+Phase 1 prices hold up against similar services, but margin is the risk. At $1,499 for 120 clips we earn about $12.50 a clip, so a clip must cost us under $5 to make it work. Checked 30 Nov 2026.
+
+| Service | Market | Price a month (USD) | Short clips a month | Per clip (USD) | Posting included |
+| --- | --- | --- | --- | --- | --- |
+| [ShortVids](https://shortvids.co/pricing/) StartUp | US | $999 | 30–35 | $29–33 | No |
+| [ShortVids](https://shortvids.co/pricing/) Growth | US | $2,499 | 60–65 | $38–42 | From month 2 |
+| [ShortVids](https://shortvids.co/pricing/) Creator | US | $4,999 | 90–95 | $53–56 | Yes |
+| [Vidpros](https://vidpros.com/pricing/) Starter to Scale | US | $1,000–4,000 | 20–160 | $25–50 | No |
+| [Digital Marketing Agency](https://www.digitalmarketingagency.sg/pricing/social-media/videography) Silver | Singapore | $1,800 (currency not stated; filming included) | 15 | $120 | Not listed |
+| [Dubai freelance editors](https://fueler.io/blog/choosing-a-video-editing-service-for-dubai-businesses) | UAE | AED 150–300 an hour | By the hour | $10–27 (at 15–20 min a clip, assumption) | No |
+| Our Starter | Phase 1 | $1,499 | 120 | $12.50 | Yes, 2 pages |
+| Our Growth | Phase 1 | $2,499 | 240 | $10.40 | Yes, 4 pages |
+| Our Scale | Phase 1 | $3,999+ | 360+ | $11.10 | Yes, 6+ pages |
+
+Pay-per-view clipping campaigns are a different buyer: clippers get $1–5 per 1,000 views ([Digiday](https://digiday.com/media/wtf-is-clipping/), May 2025), and managed campaigns start around $5,000–15,000 ([OpusClip's list](https://www.opus.pro/blog/best-clipping-agencies), a vendor page).
+
+**What it means**
+
+- Keep Phase 1 prices as the opening quote. They sit inside the $999–4,999 band US services charge, and ours include posting on our pages.
+- Per clip, we are the cheapest on the list. That sells well but leaves a thin margin.
+- Margin check: Indian freelancers quote ₹1,000–3,000 per short video ([Fueler](https://www.fueler.io/blog/freelance-video-editing-rates-india-vs-global-market), for 2–5 minute edits). At about ₹88 to $1 (assumption; check the day's rate), ₹1,000 is $11, nearly all of the $12.50 we earn per Starter clip.
+- For about 60% gross margin, a clip must cost under $5 (about ₹440) all in. Assumption to test: 2 freelancers who cut 30–60 second captioned clips at ₹300–400 each, using AI clip tools.
+- The Phase 2–3 column does not work as written: $699 for 120 clips is $5.80 a clip, so a clip must cost under $2.30. Cut clip counts in that column rather than the price. Test before Phase 2.
+- No reliable AED or AUD monthly package prices were found. Ask every Phase 1 call what they pay for editing now, and log it in the tracker.
+
+**Test on the first 10 calls**
+
+1. Calls 1–5: quote list prices; log each reaction to price.
+2. If 3 of 5 say price is the blocker: on calls 6–10, offer Starter as 90 clips for $1,199 (fewer clips, not a discount).
+3. If 4 of 5 accept without pushback: on calls 6–10, quote Starter at $1,799.
+4. Day 21 review: set final prices from these results.
+
+## Getting clients
+
+Run the same outreach system in every market, with WhatsApp as the main follow-up channel.
+
+- Build a scored list of 200–300 creators per market: niche, size, and whether a business sits behind the channel.
+- Send 20 a day per market by email and Instagram DM, in the creator's morning.
+- Put a WhatsApp link on every message, page and document. In the Gulf and Southeast Asia most deals move there after the first reply.
+- Use LinkedIn for business creators in the UAE, Singapore and Australia.
+- Lead with 2–3 sample clips cut from the creator's own video.
+- Write Arabic outreach with a native speaker.
+- Book 15-minute calls and ask for a yes on the call.
+
+## Tools and operations
+
+A low-cost stack the team can set up in one week.
+
+- **Tracker:** Google Sheets with Apps Script for lists, email sending, DMs and replies.
+- **Posting:** Buffer to schedule clips on every page.
+- **Calls:** Calendly, plus WhatsApp Business.
+- **Clients:** a live dashboard per client; contracts and invoices as Gmail drafts, checked before sending.
+- **Editing:** a shared caption style per client, with Arabic fonts and right-to-left captions.
+- **Payments:** Stripe, Wise or PayPal, first month up front.
+- **AI:** Claude for research, outreach copy and automation.
+
+## Money, legal and the partner agreement
+
+Sign a short term sheet by day 2 and the full partner agreement before the first client pays.
+
+- **Partner agreement:** equity split, vesting, hours each founder commits, who decides what, and how a founder exits or is bought out. Weight equity by hours committed and who is full time, not equal thirds by default; vest over 4 years with a 1-year cliff.
+- **Company:** register where the founders live (in India, an LLP or private limited). Check GST on exported services (LUT) with a CA. Consider a UAE free-zone licence once Gulf revenue is steady.
+- **Client contract:** the creator lets us clip and post their content; we run the pages for them; it says who keeps the pages if they leave.
+- **Revenue order:** running costs first, then a fixed monthly draw per founder, then profit split by equity.
+
+## End-to-end client flow
+
+Every client moves through the same nine steps, each with one owner.
+
+1. **Find** (Sales): add the creator to the tracker and score them.
+2. **Reach** (Sales): email and DM with sample clips; follow up on WhatsApp.
+3. **Call** (Sales): 15-minute call; the creator picks a plan.
+4. **Sign and pay** (Ops): contract and first invoice; the first month is paid up front.
+5. **Onboard, day 1** (Production): agree the source videos, page names and edit style.
+6. **First batch, days 1–3** (Production): the client approves clips and asks for changes.
+7. **Go live, day 3 on** (Ops): pages post daily; the client's dashboard is live.
+8. **Review, day 30** (Sales): show which cuts won; the client renews, upgrades or stops.
+9. **Every month after** (all): invoice, new batch, report; ask for a testimonial and referrals.
+
+## Launch plan (3 weeks)
+
+Everything is front-loaded: outreach starts on day 4, and by day 21 the goal is 10 sales calls, 1–2 paying clients and a first read on which market closes best.
+
+1. **Days 1–2, decide and set up:** name, domain and handles; business email, WhatsApp Business, Calendly; partner term sheet signed; company registration and CA call started; tracker sheet live.
+2. **Days 2–3, sales kit and lists:** one-pager, 5-slide deck, one-page site, outreach templates; 100 scored creators each for the UAE, Australia/New Zealand and Singapore; sample clips for the top 10 in each; 2 showcase pages posting daily.
+3. **Day 4, launch:** announce on the agency's Instagram, LinkedIn and X; the first outreach batch goes out.
+4. **Days 4–14, outreach:** 20 a day per market by email and DM; WhatsApp follow-up within 24 hours of a reply; lists grow to 200–300 per market by day 10. Target: 10 calls by day 14.
+5. **Days 8–21, close and deliver:** sign and invoice on the call; onboard in 1 day; first batch within 3 days; fix what breaks and write it into the playbook.
+6. **Days 15–21, push:** follow up every open lead; post the first client results as proof. Target: 1–2 paying clients.
+7. **Day 21, review:** close rate by market, prices, hours per founder; plan the next 3 weeks: editors, Phase 2 markets, Arabic outreach.
+
+## Open decisions
+
+- [ ] Brand name
+- [ ] Equity split, and who works full time
+- [ ] Which market goes first if only one can
+- [ ] Arabic: a founder, a hire or a freelancer
+- [ ] Final prices after the first 10 calls
