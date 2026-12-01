@@ -60,25 +60,23 @@ Phase 1 is the UK, UAE, Australia/New Zealand and Singapore: English works there
 
 ## Team of 3
 
-Founder 1, the experienced founder, owns all sales: every market, all outreach and every call. Founders 2 and 3 split the delivery and admin work evenly, five tasks each. Once a client signs, clipping is shared equally.
+Founder 1, the experienced founder, owns all sales: every market, all outreach and every call. Founders 2 and 3 split the delivery and admin work evenly, four tasks each. Once a client signs, clipping is shared equally.
 
 | | Founder 1 | Founder 2 | Founder 3 |
 | --- | --- | --- | --- |
 | Experience | Seasoned in this market | New | New |
-| Owns | Sales: all markets, all outreach, every sales call, pricing, call script, templates, tracker, client relationships | Content: edit style guide, caption templates, client onboarding, dashboards, monthly client reports | Pages and money: satellite pages, Buffer setup, contracts, invoices, freelancer hiring and pay |
+| Owns | Sales: all markets, all outreach, every sales call, pricing, call script, templates, tracker, client relationships | Content: edit style guide, caption templates, dashboards, monthly client reports | Pages and money: satellite pages, Buffer setup, contracts, invoices |
 | Set up by day 3 | Creator lists, tracker, call script, outreach templates | Style guide, caption templates, dashboard and report templates | Showcase pages, Buffer, contract and invoice templates |
-| Every client | Day-30 review, renewals, upgrades, referrals | Onboarding call, weekly dashboard update, monthly report | Contract, new pages, monthly invoice, freelancer pay |
+| Client calls | Founder 1 only: sales calls, onboarding calls, day-30 reviews, renewals | None | None |
 | Clipping | Joins when volume needs it | Equal share | Equal share |
 | Clip checks | Spot-checks 1 in 10 clips | Checks Founder 3's clips | Checks Founder 2's clips |
 
 Clipping is the biggest job: one clip takes 15–20 minutes (assumption to test), so one Starter client is 30–40 hours a month. That is why no single founder carries it.
 
 - Clipping is split equally among whoever clips that month: two founders at 50% each, or all three at a third each. Each founder schedules the clips they cut in Buffer.
-- Before the first client, Founders 2 and 3 split the 60–90 sample clips equally.
 - Founder 1 can cover every market alone because email sends run from the tracker's Apps Script.
-- Founder 1 holds a 30-minute review with Founder 2 and with Founder 3 every week.
-- Log hours each week in the tracker. If Founder 2 or 3 runs 20% over the other two weeks running, move one task between them, such as monthly reports or freelancer pay.
-- First freelance editor at client 3, paid per clip; their clips come out of the shared clipping.
+- Every client call is Founder 1's: sales, onboarding, day-30 reviews and renewals.
+- Log hours each week in the tracker. If Founder 2 or 3 runs 20% over the other two weeks running, move one task between them, such as monthly reports or invoices.
 - Equity reflects committed hours and experience, not an automatic equal three-way split. Agree it in the term sheet by day 2.
 
 ## Plans and pricing
@@ -117,7 +115,7 @@ Pay-per-view clipping campaigns are a different buyer: clippers get $1–5 per 1
 - Keep Phase 1 prices as the opening quote. They sit inside the $999–4,999 band US services charge, and ours include posting on our pages.
 - Per clip, we are the cheapest on the list. That sells well but leaves a thin margin.
 - Margin check: Indian freelancers quote ₹1,000–3,000 per short video ([Fueler](https://www.fueler.io/blog/freelance-video-editing-rates-india-vs-global-market), for 2–5 minute edits). At about ₹88 to $1 (assumption; check the day's rate), ₹1,000 is $11, nearly all of the $12.50 we earn per Starter clip.
-- For about 60% gross margin, a clip must cost under $5 (about ₹440) all in. Assumption to test: 2 freelancers who cut 30–60 second captioned clips at ₹300–400 each, using AI clip tools.
+- For about 60% gross margin, a clip must cost under $5 (about ₹440) all in. Founders do all the clipping, so the real cost is founder time: track minutes per clip and use AI clip tools to keep it down.
 - The Phase 2–3 column does not work as written: $699 for 120 clips is $5.80 a clip, so a clip must cost under $2.30. Cut clip counts in that column rather than the price. Test before Phase 2.
 - No reliable AED or AUD monthly package prices were found, and UK prices are not checked yet. Ask every Phase 1 call what they pay for editing now, and log it in the tracker.
 
@@ -168,7 +166,7 @@ Every client moves through the same nine steps, each with a named owner.
 2. **Reach** (Founder 1): email and DM with sample clips; follow up on WhatsApp.
 3. **Call** (Founder 1): 15-minute call; the creator picks a plan.
 4. **Sign and pay** (Founder 3): contract and first invoice; the first month is paid up front.
-5. **Onboard, day 1** (Founder 2): agree the source videos, page names and edit style.
+5. **Onboard, day 1** (Founder 1): agree the source videos, page names and edit style.
 6. **First batch, days 1–3** (everyone clipping, equal shares; Founders 2 and 3 check each other's clips): the client approves clips and asks for changes.
 7. **Go live, day 3 on** (Founder 3 for pages, Founder 2 for the dashboard): pages post daily; the client's dashboard is live.
 8. **Review, day 30** (Founder 1, using Founder 2's report): show which cuts won; the client renews, upgrades or stops.
@@ -184,7 +182,7 @@ Everything is front-loaded: outreach starts on day 4, and by day 21 the goal is 
 4. **Days 4–14, outreach:** 60 a day across all markets by email and DM; WhatsApp follow-up within 24 hours of a reply; lists grow to 200–300 per market by day 10. Target: 10 calls by day 14.
 5. **Days 8–21, close and deliver:** sign and invoice on the call; onboard in 1 day; first batch within 3 days; fix what breaks and write it into the playbook.
 6. **Days 15–21, push:** follow up every open lead; post the first client results as proof. Target: 1–2 paying clients.
-7. **Day 21, review:** close rate by market, prices, hours per founder; plan the next 3 weeks: editors and Phase 2 markets.
+7. **Day 21, review:** close rate by market, prices, hours per founder; plan the next 3 weeks: clipping load and Phase 2 markets.
 
 ## Open decisions
 
