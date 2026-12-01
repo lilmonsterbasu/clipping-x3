@@ -1,26 +1,26 @@
-# Founder 2: Rahul (Content)
+# Founder 2: Rahul
 
-Your part of the plan. The full plan is in [plan/blueprint.md](../plan/blueprint.md).
+Your part of the plan. The full plan is in [plan/blueprint.md](../plan/blueprint.md). Your setup tasks are the GitHub issues labelled `founder-2`.
 
 ## You own
 
 - Edit style guide
-- Caption templates
 - Client dashboards
-- Monthly client reports
+- Satellite pages
+- Contracts
 
 ## Set up by day 3
 
 - [ ] Edit style guide: cut length, hook style, caption font and placement, end card pointing to the creator's main channel
-- [ ] Caption templates for each clip type
 - [ ] Client dashboard template: clips posted, views and followers per page, top clips
-- [ ] Monthly client report template; Founder 1 uses it in the day-30 review
+- [ ] Two showcase pages live, posting sample clips daily
+- [ ] Contract template: the creator lets us clip and post their content, we run the pages, and it says who keeps the pages if they leave
 
 ## Once a client signs
 
-- Get the client's dashboard live at go-live (day 3)
-- Update each dashboard weekly
-- Send the monthly report to Founder 1 before the day-30 review
+- Send the contract
+- Create the client's pages; Founder 3 connects them to Buffer
+- Get the client's dashboard live at go-live (day 3), then update it weekly
 
 ## Clipping
 
