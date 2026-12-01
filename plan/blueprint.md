@@ -60,23 +60,27 @@ Phase 1 is the UK, UAE, Australia/New Zealand and Singapore: English works there
 
 ## Team of 3
 
-Each founder sells their own Phase 1 markets end to end, clips a share of every client's videos, and leads one function. Hours stay roughly equal as clients grow, instead of piling onto one person.
+Founder 1 is the experienced founder: they sell, run the calls, set prices and coach. Founders 2 and 3 are new, so they get mirror-image roles: one market each, the same outreach, the same clipping share, and one lead area each.
 
 | | Founder 1 | Founder 2 | Founder 3 |
 | --- | --- | --- | --- |
-| Leads | Sales: templates, pricing, call script, tracker | Production: edit style, caption style, freelancers | Ops: pages, dashboards, contracts, invoices |
-| Task on every clip | None | Checks it before it posts | Schedules it in Buffer |
-| Markets owned: lists, calls, client contact | UK | UAE | Australia, New Zealand, Singapore |
-| Outreach | 20 messages a day | 20 messages a day | 20 messages a day (10 AU/NZ, 10 Singapore) |
-| Share of clipping | 40% | 30% | 30% |
+| Experience | Seasoned in this market | New | New |
+| Leads | Sales: pricing, call script, templates, tracker; coaches Founders 2 and 3 | Production: edit style, caption templates, freelancers, monthly client reports | Ops: satellite pages, Buffer, dashboards, contracts and invoices |
+| Markets owned: lists, outreach, booking calls, client contact | UK, UAE | Australia, New Zealand | Singapore |
+| Outreach | 20 messages a day (10 UK, 10 UAE) | 20 messages a day | 20 messages a day |
+| Sales calls | Runs every call until day 14, then joins | Listens in on their market's calls, runs them from day 15 | Listens in on their market's calls, runs them from day 15 |
+| Clip checks | Spot-checks 1 in 10 clips | Checks Founder 3's clips | Checks Founder 2's clips |
+| Share of clipping | 20% | 40% | 40% |
 
 Why split it this way: one clip takes 15–20 minutes (assumption to test), so one Starter client is 30–40 hours of clipping a month. With a single Production founder, they top out at about 4 Starter clients while Sales goes quiet after closing.
 
-- Founders 2 and 3 mirror each other: the same clipping share, the same outreach, one lead role each, and one task on every clip.
-- Swap the UAE with Founder 3 if Founder 3 has the Gulf contacts.
-- Log hours each week in the tracker. If one founder runs 20% over the others two weeks running, move clips or a market.
-- First freelance editor at client 3, paid per clip; their clips come off everyone's share.
-- Equity and draws follow committed hours, not an automatic equal three-way split.
+- Founder 1 clips the least (20%): calls, pricing and coaching are where experience pays off.
+- Founder 1 also takes the UAE: business and real-estate creators there are the biggest deals and need an experienced closer. That leaves Founders 2 and 3 one market each.
+- Founders 2 and 3 check each other's clips, so both learn the standard; Founder 1 spot-checks.
+- Founder 1 holds a 30-minute review with Founder 2 and with Founder 3 every week.
+- Log hours each week in the tracker. If Founder 2 or 3 runs 20% over the other two weeks running, move clips between them.
+- First freelance editor at client 3, paid per clip; their clips come off Founders 2 and 3 first.
+- Equity reflects committed hours and experience, not an automatic equal three-way split. Agree it in the term sheet by day 2.
 
 ## Plans and pricing
 
@@ -163,12 +167,12 @@ Every client moves through the same nine steps, each with a named owner.
 
 1. **Find** (market owner): add the creator to the tracker and score them.
 2. **Reach** (market owner): email and DM with sample clips; follow up on WhatsApp.
-3. **Call** (market owner): 15-minute call; the creator picks a plan.
-4. **Sign and pay** (Ops lead): contract and first invoice; the first month is paid up front.
-5. **Onboard, day 1** (market owner and Production lead): agree the source videos, page names and edit style.
-6. **First batch, days 1–3** (all three clip; Production lead checks): the client approves clips and asks for changes.
-7. **Go live, day 3 on** (Ops lead): pages post daily; the client's dashboard is live.
-8. **Review, day 30** (market owner): show which cuts won; the client renews, upgrades or stops.
+3. **Call** (Founder 1 runs it until day 14 with the market owner listening; the market owner runs it after that): 15-minute call; the creator picks a plan.
+4. **Sign and pay** (Founder 3): contract and first invoice; the first month is paid up front.
+5. **Onboard, day 1** (market owner and Founder 2): agree the source videos, page names and edit style.
+6. **First batch, days 1–3** (all three clip; Founders 2 and 3 check each other's clips): the client approves clips and asks for changes.
+7. **Go live, day 3 on** (Founder 3): pages post daily; the client's dashboard is live.
+8. **Review, day 30** (market owner, with Founder 1): show which cuts won; the client renews, upgrades or stops.
 9. **Every month after** (all): invoice, new batch, report; ask for a testimonial and referrals.
 
 ## Launch plan (3 weeks)
