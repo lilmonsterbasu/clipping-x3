@@ -60,14 +60,14 @@ Phase 1 is the UK, UAE, Australia/New Zealand and Singapore: English works there
 
 ## Team of 3
 
-Founder 1 is the experienced founder: they sell, run the calls, set prices and coach. Founders 2 and 3 are new, so they get mirror-image roles: one market each, the same outreach, the same clipping share, and one lead area each.
+Founder 1 is the experienced founder: they sell, run the calls, set prices and coach. Founders 2 and 3 are new, so they get mirror-image roles: two countries each, the same outreach, the same clipping share, and one lead area each.
 
 | | Founder 1 | Founder 2 | Founder 3 |
 | --- | --- | --- | --- |
 | Experience | Seasoned in this market | New | New |
 | Leads | Sales: pricing, call script, templates, tracker; coaches Founders 2 and 3 | Production: edit style, caption templates, freelancers, monthly client reports | Ops: satellite pages, Buffer, dashboards, contracts and invoices |
-| Markets owned: lists, outreach, booking calls, client contact | UK, UAE | Australia, New Zealand | Singapore |
-| Outreach | 20 messages a day (10 UK, 10 UAE) | 20 messages a day | 20 messages a day |
+| Markets owned: lists, outreach, booking calls, client contact | UK | UAE, Singapore | Australia, New Zealand |
+| Outreach | 20 messages a day | 20 messages a day (10 UAE, 10 Singapore) | 20 messages a day (10 Australia, 10 New Zealand) |
 | Sales calls | Runs every call until day 14, then joins | Listens in on their market's calls, runs them from day 15 | Listens in on their market's calls, runs them from day 15 |
 | Clip checks | Spot-checks 1 in 10 clips | Checks Founder 3's clips | Checks Founder 2's clips |
 | Share of clipping | 20% | 40% | 40% |
@@ -75,7 +75,7 @@ Founder 1 is the experienced founder: they sell, run the calls, set prices and c
 Why split it this way: one clip takes 15–20 minutes (assumption to test), so one Starter client is 30–40 hours of clipping a month. With a single Production founder, they top out at about 4 Starter clients while Sales goes quiet after closing.
 
 - Founder 1 clips the least (20%): calls, pricing and coaching are where experience pays off.
-- Founder 1 also takes the UAE: business and real-estate creators there are the biggest deals and need an experienced closer. That leaves Founders 2 and 3 one market each.
+- Founder 2 owns the UAE and Singapore, both within 2.5 hours of IST. Founder 3 owns Australia and New Zealand, which share a region. Each sends 10 messages a day per country.
 - Founders 2 and 3 check each other's clips, so both learn the standard; Founder 1 spot-checks.
 - Founder 1 holds a 30-minute review with Founder 2 and with Founder 3 every week.
 - Log hours each week in the tracker. If Founder 2 or 3 runs 20% over the other two weeks running, move clips between them.
