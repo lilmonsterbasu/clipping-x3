@@ -1,4 +1,4 @@
-# Baravr
+# clipping x3
 
 Plan for a 3-person clipping and satellite-page agency selling to creators in the Middle East and Asia-Oceania. Launch runs over 3 weeks.
 
