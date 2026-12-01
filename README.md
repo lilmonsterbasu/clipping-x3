@@ -10,7 +10,7 @@ Plan for a 3-person clipping and satellite-page agency selling to creators in th
 
 | Founder | Part | Task file |
 | --- | --- | --- |
-| Founder 1 | Sales and marketing: lists, outreach, tracker, pricing, every client call | See [plan/blueprint.md](plan/blueprint.md) |
+| Founder 1 | Sales and marketing: lists, outreach, tracker, pricing, every client call | [team/founder-1.md](team/founder-1.md) |
 | Founders 2 and 3: Rahul and Anurag, together | Everything else, split 50/50: style guide, caption templates, dashboards, reports, satellite pages, Buffer, contracts, invoices | [team/founders-2-and-3-rahul-anurag.md](team/founders-2-and-3-rahul-anurag.md) |
 
 To start: `git clone https://github.com/lilmonsterbasu/clipping-x3.git`, open your task file, and pick up the GitHub issues labelled `founder-2` and `founder-3`. You both work on all of them.
