@@ -60,24 +60,25 @@ Phase 1 is the UK, UAE, Australia/New Zealand and Singapore: English works there
 
 ## Team of 3
 
-Founder 1, the experienced founder, owns sales and marketing: creator lists, outreach, the tracker, pricing and every client call. Founders 2 and 3 split everything else evenly, four tasks each, with content split between them too. Once a client signs, clipping is shared equally.
+Founder 1, the experienced founder, owns sales and marketing: creator lists, outreach, the tracker, pricing and every client call. Founders 2 and 3 share everything else as one role and split it 50/50. Once a client signs, clipping is shared equally.
 
-| | Founder 1 | Founder 2 | Founder 3 |
-| --- | --- | --- | --- |
-| Experience | Seasoned in this market | New | New |
-| Owns | Sales and marketing: creator lists, outreach, tracker, pricing, call script, outreach templates, the agency's own social posts, client relationships | Edit style guide, client dashboards, satellite pages, contracts | Caption templates, monthly client reports, Buffer, invoices |
-| Set up by day 3 | Creator lists, tracker, call script, outreach templates | Style guide, dashboard template, 2 showcase pages, contract template | Caption templates, report template, Buffer connected to the showcase pages, invoice template |
-| Client calls | Founder 1 only: sales calls, onboarding calls, day-30 reviews, renewals | None | None |
-| Clipping | Joins when volume needs it | Equal share | Equal share |
-| Clip checks | Spot-checks 1 in 10 clips | Checks Founder 3's clips | Checks Founder 2's clips |
+| | Founder 1 | Founders 2 and 3, together |
+| --- | --- | --- |
+| Experience | Seasoned in this market | New |
+| Owns | Sales and marketing: creator lists, outreach, tracker, pricing, call script, outreach templates, the agency's own social posts, client relationships | Everything else: edit style guide, caption templates, client dashboards, monthly client reports, satellite pages, Buffer, contracts, invoices |
+| Set up by day 3 | Creator lists, tracker, call script, outreach templates | Style guide, caption templates, dashboard and report templates, 2 showcase pages, Buffer, contract and invoice templates |
+| Client calls | Founder 1 only: sales calls, onboarding calls, day-30 reviews, renewals | None |
+| Clipping | Joins when volume needs it | Equal share each |
+| Clip checks | Spot-checks 1 in 10 clips | Check each other's clips |
 
 Clipping is the biggest job: one clip takes 15–20 minutes (assumption to test), so one Starter client is 30–40 hours a month. That is why no single founder carries it.
 
-- Content is split down the middle: Founder 2 has the style guide and dashboards, Founder 3 the caption templates and monthly reports. Pages and money are split the same way.
+- Founders 2 and 3 build every setup item together and split the hours 50/50.
+- Each new client gets a delivery lead, alternating between Founders 2 and 3. The delivery lead runs that client's pages, Buffer, dashboard, report, contract and invoice.
 - Clipping is split equally among whoever clips that month: two founders at 50% each, or all three at a third each. Each founder schedules the clips they cut in Buffer.
 - Founder 1 can cover every market alone because email sends run from the tracker's Apps Script.
 - Every client call is Founder 1's: sales, onboarding, day-30 reviews and renewals.
-- Log hours each week in the tracker. If Founder 2 or 3 runs 20% over the other two weeks running, move one task between them.
+- Log hours each week in the tracker. If Founder 2 or 3 runs 20% over the other two weeks running, the next new client goes to the other one.
 - Equity reflects committed hours and experience, not an automatic equal three-way split. Agree it in the term sheet by day 2.
 
 ## Plans and pricing
@@ -166,11 +167,11 @@ Every client moves through the same nine steps, each with a named owner.
 1. **Find** (Founder 1): add the creator to the tracker and score them.
 2. **Reach** (Founder 1): email and DM with sample clips; follow up on WhatsApp.
 3. **Call** (Founder 1): 15-minute call; the creator picks a plan.
-4. **Sign and pay** (Founder 2 for the contract, Founder 3 for the invoice): contract and first invoice; the first month is paid up front.
+4. **Sign and pay** (delivery lead, Founder 2 or 3): contract and first invoice; the first month is paid up front.
 5. **Onboard, day 1** (Founder 1): agree the source videos, page names and edit style.
 6. **First batch, days 1–3** (everyone clipping, equal shares; Founders 2 and 3 check each other's clips): the client approves clips and asks for changes.
-7. **Go live, day 3 on** (Founder 2 for pages and the dashboard, Founder 3 for Buffer): pages post daily; the client's dashboard is live.
-8. **Review, day 30** (Founder 1, using Founder 3's report): show which cuts won; the client renews, upgrades or stops.
+7. **Go live, day 3 on** (delivery lead): pages post daily; the client's dashboard is live.
+8. **Review, day 30** (Founder 1, using the delivery lead's report): show which cuts won; the client renews, upgrades or stops.
 9. **Every month after** (all): invoice, new batch, report; ask for a testimonial and referrals.
 
 ## Launch plan (3 weeks)
