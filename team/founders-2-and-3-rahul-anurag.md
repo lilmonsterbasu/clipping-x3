@@ -4,6 +4,7 @@ You share one role: everything except outreach and client calls, split 50/50. Th
 
 ## You own, together
 
+- The brand: name, logo, website, social accounts, pitch deck, one-pager
 - Edit style guide
 - Caption templates
 - Client dashboards
@@ -12,6 +13,16 @@ You share one role: everything except outreach and client calls, split 50/50. Th
 - Buffer
 - Contracts
 - Invoices
+
+## Do first: the brand (days 1–3), together
+
+Start with the pinned issue "Start here" (#14). Brand comes before everything else.
+
+- [ ] Brand name: shortlist 10, check domain and handles, all three founders pick by day 1, then logo and colours (#9)
+- [ ] Domain and accounts on X, Instagram, Facebook and LinkedIn (#10)
+- [ ] Landing page on the new domain by day 2 (#11)
+- [ ] Pitch deck, 5 slides (#12)
+- [ ] One-pager PDF (#13)
 
 ## Set up by day 3, together
 

@@ -17,7 +17,7 @@ Done by day 3, so outreach starts on day 4. Company registration and GST take lo
 
 **Brand and sales**
 
-- [ ] Name picked; domain and Instagram, X and LinkedIn handles secured
+- [ ] Name picked; domain and X, Instagram, Facebook and LinkedIn handles secured
 - [ ] Logo, colours, one-page website, one-pager PDF, 5-slide pitch deck
 - [ ] Business email, WhatsApp Business number, 15-minute Calendly call
 - [ ] Creator tracker sheet: lists, outreach log, replies, clients
@@ -65,8 +65,8 @@ Founder 1, the experienced founder, owns sales and marketing: creator lists, out
 | | Founder 1 | Founders 2 and 3, together |
 | --- | --- | --- |
 | Experience | Seasoned in this market | New |
-| Owns | Sales and marketing: creator lists, outreach, tracker, pricing, call script, outreach templates, the agency's own social posts, client relationships | Everything else: edit style guide, caption templates, client dashboards, monthly client reports, satellite pages, Buffer, contracts, invoices |
-| Set up by day 3 | Creator lists, tracker, call script, outreach templates | Style guide, caption templates, dashboard and report templates, 2 showcase pages, Buffer, contract and invoice templates |
+| Owns | Sales and marketing: creator lists, outreach, tracker, pricing, call script, outreach templates, the agency's own social posts, client relationships | Everything else: the brand (name, logo, website, social accounts, pitch deck, one-pager), edit style guide, caption templates, client dashboards, monthly client reports, satellite pages, Buffer, contracts, invoices |
+| Set up by day 3 | Creator lists, tracker, call script, outreach templates | Brand first: name, logo, domain, X, Instagram, Facebook and LinkedIn accounts, landing page, pitch deck, one-pager. Then style guide, caption templates, dashboard and report templates, 2 showcase pages, Buffer, contract and invoice templates |
 | Client calls | Founder 1 only: sales calls, onboarding calls, day-30 reviews, renewals | None |
 | Clipping | Joins when volume needs it | Equal share each |
 | Clip checks | Spot-checks 1 in 10 clips | Check each other's clips |
@@ -180,7 +180,7 @@ Everything is front-loaded: outreach starts on day 4, and by day 21 the goal is 
 
 1. **Days 1–2, decide and set up:** name, domain and handles; business email, WhatsApp Business, Calendly; partner term sheet signed; company registration and CA call started; tracker sheet live.
 2. **Days 2–3, sales kit and lists:** one-pager, 5-slide deck, one-page site, outreach templates; 100 scored creators each for the UK, UAE, Australia/New Zealand and Singapore; sample clips for the top 10 in each; 2 showcase pages posting daily.
-3. **Day 4, launch:** announce on the agency's Instagram, LinkedIn and X; the first outreach batch goes out.
+3. **Day 4, launch:** announce on the agency's X, Instagram, Facebook and LinkedIn; the first outreach batch goes out.
 4. **Days 4–14, outreach:** 60 a day across all markets by email and DM; WhatsApp follow-up within 24 hours of a reply; lists grow to 200–300 per market by day 10. Target: 10 calls by day 14.
 5. **Days 8–21, close and deliver:** sign and invoice on the call; onboard in 1 day; first batch within 3 days; fix what breaks and write it into the playbook.
 6. **Days 15–21, push:** follow up every open lead; post the first client results as proof. Target: 1–2 paying clients.
