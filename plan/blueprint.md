@@ -2,7 +2,7 @@
 
 As of 1 Dec 2026
 
-A 3-person clipping and satellite-page agency, selling to creators in the UK, the Middle East and Asia-Oceania. Start with English-speaking markets that pay well (UK, UAE, Australia, Singapore), then add Arabic and Southeast Asian creators.
+A 3-person clipping and satellite-page agency, selling to creators in the UK, the Middle East and Asia-Oceania. Start with English-speaking markets that pay well (UK, UAE, Australia, Singapore), then add the wider Gulf and Southeast Asia. Everything runs in English.
 
 ## Set up now (days 1–3)
 
@@ -21,12 +21,12 @@ Done by day 3, so outreach starts on day 4. Company registration and GST take lo
 - [ ] Logo, colours, one-page website, one-pager PDF, 5-slide pitch deck
 - [ ] Business email, WhatsApp Business number, 15-minute Calendly call
 - [ ] Creator tracker sheet: lists, outreach log, replies, clients
-- [ ] Outreach templates in English (Arabic later), approved by all three
+- [ ] Outreach templates in English, approved by all three
 
 **Delivery**
 
 - [ ] Contract and invoice templates
-- [ ] Edit style guide and caption templates (English and Arabic)
+- [ ] Edit style guide and caption templates
 - [ ] Buffer account and client dashboard template
 - [ ] Two showcase pages live, posting sample clips daily as proof
 
@@ -44,19 +44,19 @@ We clip a creator's videos and post them every day on pages we run for them, so 
 
 Phase 1 is the UK, UAE, Australia/New Zealand and Singapore: English works there, and creators have the budget.
 
-| Market | Creators to target | Main platforms | Language | Phase |
-| --- | --- | --- | --- | --- |
-| UK | Business, finance, podcasts, tech, fitness | Instagram, TikTok, YouTube Shorts | English | 1 |
-| UAE | Business, real estate, finance, tech, fitness, podcasts | Instagram, TikTok, Snapchat, YouTube Shorts | English, Arabic | 1 |
-| Australia, New Zealand | Podcasts, business, finance, fitness, tech | Instagram, TikTok, YouTube Shorts | English | 1 |
-| Singapore | Finance, tech, business, education | Instagram, TikTok, YouTube Shorts | English | 1 |
-| Saudi Arabia, Qatar, Kuwait | Business, self-improvement, faith, podcasts | Snapchat, TikTok, Instagram, YouTube | Arabic (Gulf) | 2 |
-| Malaysia | Business, finance, education, faith | TikTok, Instagram, YouTube Shorts | English, Malay | 2 |
-| Philippines, Indonesia | Education, business, finance | TikTok, Facebook, Instagram, YouTube | English, Tagalog, Bahasa | 3 |
+| Market | Creators to target | Main platforms | Phase |
+| --- | --- | --- | --- |
+| UK | Business, finance, podcasts, tech, fitness | Instagram, TikTok, YouTube Shorts | 1 |
+| UAE | Business, real estate, finance, tech, fitness, podcasts | Instagram, TikTok, Snapchat, YouTube Shorts | 1 |
+| Australia, New Zealand | Podcasts, business, finance, fitness, tech | Instagram, TikTok, YouTube Shorts | 1 |
+| Singapore | Finance, tech, business, education | Instagram, TikTok, YouTube Shorts | 1 |
+| Saudi Arabia, Qatar, Kuwait | Business, self-improvement, faith, podcasts | Snapchat, TikTok, Instagram, YouTube | 2 |
+| Malaysia | Business, finance, education, faith | TikTok, Instagram, YouTube Shorts | 2 |
+| Philippines, Indonesia | Education, business, finance | TikTok, Facebook, Instagram, YouTube | 3 |
 
 - Time zones suit a team in India: the UK is 5.5 hours behind IST (4.5 in summer), the Gulf 1.5 hours behind, Singapore 2.5 hours ahead, Sydney 4.5–5.5 hours ahead.
 - Plan around Ramadan (around Feb–Mar 2027) and Gulf weekends: Sat–Sun in the UAE, Fri–Sat in Saudi Arabia.
-- Arabic clips need native-speaker captions in right-to-left layout, not machine translation.
+- Everything runs in English: outreach, clips and captions. Target creators who publish in English.
 
 ## Team of 3
 
@@ -64,7 +64,7 @@ Each founder sells their own Phase 1 markets end to end, clips a share of every 
 
 | | Founder 1 | Founder 2 | Founder 3 |
 | --- | --- | --- | --- |
-| Leads | Sales: templates, pricing, call script, tracker | Production: edit style, freelancers, Arabic captions | Ops: pages, dashboards, contracts, invoices |
+| Leads | Sales: templates, pricing, call script, tracker | Production: edit style, caption style, freelancers | Ops: pages, dashboards, contracts, invoices |
 | Task on every clip | None | Checks it before it posts | Schedules it in Buffer |
 | Markets owned: lists, calls, client contact | UK | UAE | Australia, New Zealand, Singapore |
 | Outreach | 20 messages a day | 20 messages a day | 20 messages a day (10 AU/NZ, 10 Singapore) |
@@ -73,25 +73,23 @@ Each founder sells their own Phase 1 markets end to end, clips a share of every 
 Why split it this way: one clip takes 15–20 minutes (assumption to test), so one Starter client is 30–40 hours of clipping a month. With a single Production founder, they top out at about 4 Starter clients while Sales goes quiet after closing.
 
 - Founders 2 and 3 mirror each other: the same clipping share, the same outreach, one lead role each, and one task on every clip.
-- Founder 2 takes the UAE because Production leads Arabic captions. Swap the UAE with Founder 3 if Founder 3 has the Gulf contacts.
+- Swap the UAE with Founder 3 if Founder 3 has the Gulf contacts.
 - Log hours each week in the tracker. If one founder runs 20% over the others two weeks running, move clips or a market.
 - First freelance editor at client 3, paid per clip; their clips come off everyone's share.
 - Equity and draws follow committed hours, not an automatic equal three-way split.
-- One founder (or a freelancer) should be a native Arabic speaker before Phase 2.
 
 ## Plans and pricing
 
 Three plans: full price in Phase 1 markets, a lower price in Phase 2–3 markets.
 
 | Plan | Clips a month | Pages | UK, UAE, Gulf, AU/NZ, Singapore (USD/month) | Malaysia, Philippines, Indonesia (USD/month) |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | Starter | 120 | 2 | $1,499 | $699 |
 | Growth | 240 | 4 | $2,499 | $1,199 |
 | Scale | 360+ | 6+ | $3,999+ | $1,899+ |
 
 - These are starting prices to test on the first 10 sales calls, not researched market rates. Adjust after that.
 - Bill in USD; offer GBP, AED, AUD or SGD invoices on request.
-- Arabic or bilingual captions are included in Gulf plans, not sold as an extra.
 
 ## Pricing study
 
@@ -136,7 +134,6 @@ Run the same outreach system in every market, with WhatsApp as the main follow-u
 - Put a WhatsApp link on every message, page and document. In the Gulf and Southeast Asia most deals move there after the first reply.
 - Use LinkedIn for business creators in the UK, UAE, Singapore and Australia.
 - Lead with 2–3 sample clips cut from the creator's own video.
-- Write Arabic outreach with a native speaker.
 - Book 15-minute calls and ask for a yes on the call.
 
 ## Tools and operations
@@ -147,7 +144,7 @@ A low-cost stack the team can set up in one week.
 - **Posting:** Buffer to schedule clips on every page.
 - **Calls:** Calendly, plus WhatsApp Business.
 - **Clients:** a live dashboard per client; contracts and invoices as Gmail drafts, checked before sending.
-- **Editing:** a shared caption style per client, with Arabic fonts and right-to-left captions.
+- **Editing:** a shared caption style per client.
 - **Payments:** Stripe, Wise or PayPal, first month up front.
 - **AI:** Claude for research, outreach copy and automation.
 
@@ -184,12 +181,11 @@ Everything is front-loaded: outreach starts on day 4, and by day 21 the goal is 
 4. **Days 4–14, outreach:** 20 a day per founder by email and DM; WhatsApp follow-up within 24 hours of a reply; lists grow to 200–300 per market by day 10. Target: 10 calls by day 14.
 5. **Days 8–21, close and deliver:** sign and invoice on the call; onboard in 1 day; first batch within 3 days; fix what breaks and write it into the playbook.
 6. **Days 15–21, push:** follow up every open lead; post the first client results as proof. Target: 1–2 paying clients.
-7. **Day 21, review:** close rate by market, prices, hours per founder; plan the next 3 weeks: editors, Phase 2 markets, Arabic outreach.
+7. **Day 21, review:** close rate by market, prices, hours per founder; plan the next 3 weeks: editors and Phase 2 markets.
 
 ## Open decisions
 
 - [ ] Brand name
 - [ ] Equity split, and who works full time
 - [ ] Which market goes first if only one can
-- [ ] Arabic: a founder, a hire or a freelancer
 - [ ] Final prices after the first 10 calls

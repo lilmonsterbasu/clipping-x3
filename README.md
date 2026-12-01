@@ -9,7 +9,8 @@ Plan for a 3-person clipping and satellite-page agency selling to creators in th
 ## At a glance
 
 - **Phase 1 markets:** UK, UAE, Australia/New Zealand, Singapore (English)
-- **Phase 2:** Saudi Arabia, Qatar, Kuwait (Arabic), Malaysia
+- **Phase 2:** Saudi Arabia, Qatar, Kuwait, Malaysia
+- **Language:** everything in English
 - **Phase 3:** Philippines, Indonesia
 - **Plans (Phase 1, USD/month, to test):** Starter $1,499 · Growth $2,499 · Scale $3,999+
 - **Launch:** setup on days 1–3, outreach from day 4, review on day 21
