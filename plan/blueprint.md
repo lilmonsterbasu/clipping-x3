@@ -1,4 +1,4 @@
-# Clipping agency blueprint: Middle East and Asia-Oceania
+# Clipping agency blueprint: UK, Middle East and Asia-Oceania
 
 As of 1 Dec 2026
 
