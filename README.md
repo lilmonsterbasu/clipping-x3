@@ -1,6 +1,6 @@
 # clipping x3
 
-Plan for a 3-person clipping and satellite-page agency selling to creators in the Middle East and Asia-Oceania. Launch runs over 3 weeks.
+Plan for a 3-person clipping and satellite-page agency selling to creators in the UK, the Middle East and Asia-Oceania. Launch runs over 3 weeks.
 
 ## What's here
 
@@ -8,7 +8,7 @@ Plan for a 3-person clipping and satellite-page agency selling to creators in th
 
 ## At a glance
 
-- **Phase 1 markets:** UAE, Australia/New Zealand, Singapore (English)
+- **Phase 1 markets:** UK, UAE, Australia/New Zealand, Singapore (English)
 - **Phase 2:** Saudi Arabia, Qatar, Kuwait (Arabic), Malaysia
 - **Phase 3:** Philippines, Indonesia
 - **Plans (Phase 1, USD/month, to test):** Starter $1,499 · Growth $2,499 · Scale $3,999+
@@ -19,7 +19,7 @@ Plan for a 3-person clipping and satellite-page agency selling to creators in th
 
 - All plan sections are agreed.
 - Prices are untested. The first 10 calls test them (see Pricing study).
-- Next: brand name with domain and handle checks, partner term sheet, outreach templates, creator lists for UAE, AU/NZ and Singapore.
+- Next: brand name with domain and handle checks, partner term sheet, outreach templates, creator lists for the UK, UAE, AU/NZ and Singapore.
 
 ## License
 
