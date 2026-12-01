@@ -60,26 +60,25 @@ Phase 1 is the UK, UAE, Australia/New Zealand and Singapore: English works there
 
 ## Team of 3
 
-Founder 1 is the experienced founder: they sell, run the calls, set prices and coach. Founders 2 and 3 are new, so they get mirror-image roles: two countries each, the same outreach, the same clipping share, and one lead area each.
+Founder 1, the experienced founder, owns all sales: every market, all outreach and every call. Founders 2 and 3 split the delivery and admin work evenly, five tasks each. Once a client signs, clipping is shared equally.
 
 | | Founder 1 | Founder 2 | Founder 3 |
 | --- | --- | --- | --- |
 | Experience | Seasoned in this market | New | New |
-| Leads | Sales: pricing, call script, templates, tracker; coaches Founders 2 and 3 | Production: edit style, caption templates, freelancers, monthly client reports | Ops: satellite pages, Buffer, dashboards, contracts and invoices |
-| Markets owned: lists, outreach, booking calls, client contact | UK | UAE, Singapore | Australia, New Zealand |
-| Outreach | 20 messages a day | 20 messages a day (10 UAE, 10 Singapore) | 20 messages a day (10 Australia, 10 New Zealand) |
-| Sales calls | Runs every call until day 14, then joins | Listens in on their market's calls, runs them from day 15 | Listens in on their market's calls, runs them from day 15 |
+| Owns | Sales: all markets, all outreach, every sales call, pricing, call script, templates, tracker, client relationships | Content: edit style guide, caption templates, client onboarding, dashboards, monthly client reports | Pages and money: satellite pages, Buffer setup, contracts, invoices, freelancer hiring and pay |
+| Set up by day 3 | Creator lists, tracker, call script, outreach templates | Style guide, caption templates, dashboard and report templates | Showcase pages, Buffer, contract and invoice templates |
+| Every client | Day-30 review, renewals, upgrades, referrals | Onboarding call, weekly dashboard update, monthly report | Contract, new pages, monthly invoice, freelancer pay |
+| Clipping | Joins when volume needs it | Equal share | Equal share |
 | Clip checks | Spot-checks 1 in 10 clips | Checks Founder 3's clips | Checks Founder 2's clips |
-| Share of clipping | 20% | 40% | 40% |
 
-Why split it this way: one clip takes 15–20 minutes (assumption to test), so one Starter client is 30–40 hours of clipping a month. With a single Production founder, they top out at about 4 Starter clients while Sales goes quiet after closing.
+Clipping is the biggest job: one clip takes 15–20 minutes (assumption to test), so one Starter client is 30–40 hours a month. That is why no single founder carries it.
 
-- Founder 1 clips the least (20%): calls, pricing and coaching are where experience pays off.
-- Founder 2 owns the UAE and Singapore, both within 2.5 hours of IST. Founder 3 owns Australia and New Zealand, which share a region. Each sends 10 messages a day per country.
-- Founders 2 and 3 check each other's clips, so both learn the standard; Founder 1 spot-checks.
+- Clipping is split equally among whoever clips that month: two founders at 50% each, or all three at a third each. Each founder schedules the clips they cut in Buffer.
+- Before the first client, Founders 2 and 3 split the 60–90 sample clips equally.
+- Founder 1 can cover every market alone because email sends run from the tracker's Apps Script.
 - Founder 1 holds a 30-minute review with Founder 2 and with Founder 3 every week.
-- Log hours each week in the tracker. If Founder 2 or 3 runs 20% over the other two weeks running, move clips between them.
-- First freelance editor at client 3, paid per clip; their clips come off Founders 2 and 3 first.
+- Log hours each week in the tracker. If Founder 2 or 3 runs 20% over the other two weeks running, move one task between them, such as monthly reports or freelancer pay.
+- First freelance editor at client 3, paid per clip; their clips come out of the shared clipping.
 - Equity reflects committed hours and experience, not an automatic equal three-way split. Agree it in the term sheet by day 2.
 
 ## Plans and pricing
@@ -134,7 +133,7 @@ Pay-per-view clipping campaigns are a different buyer: clippers get $1–5 per 1
 Run the same outreach system in every market, with WhatsApp as the main follow-up channel.
 
 - Build a scored list of 200–300 creators per market: niche, size, and whether a business sits behind the channel.
-- Send 20 a day per founder by email and Instagram DM, in the creator's morning.
+- Send 60 a day across all markets by email and Instagram DM, all from Founder 1, in the creator's morning.
 - Put a WhatsApp link on every message, page and document. In the Gulf and Southeast Asia most deals move there after the first reply.
 - Use LinkedIn for business creators in the UK, UAE, Singapore and Australia.
 - Lead with 2–3 sample clips cut from the creator's own video.
@@ -165,14 +164,14 @@ Sign a short term sheet by day 2 and the full partner agreement before the first
 
 Every client moves through the same nine steps, each with a named owner.
 
-1. **Find** (market owner): add the creator to the tracker and score them.
-2. **Reach** (market owner): email and DM with sample clips; follow up on WhatsApp.
-3. **Call** (Founder 1 runs it until day 14 with the market owner listening; the market owner runs it after that): 15-minute call; the creator picks a plan.
+1. **Find** (Founder 1): add the creator to the tracker and score them.
+2. **Reach** (Founder 1): email and DM with sample clips; follow up on WhatsApp.
+3. **Call** (Founder 1): 15-minute call; the creator picks a plan.
 4. **Sign and pay** (Founder 3): contract and first invoice; the first month is paid up front.
-5. **Onboard, day 1** (market owner and Founder 2): agree the source videos, page names and edit style.
-6. **First batch, days 1–3** (all three clip; Founders 2 and 3 check each other's clips): the client approves clips and asks for changes.
-7. **Go live, day 3 on** (Founder 3): pages post daily; the client's dashboard is live.
-8. **Review, day 30** (market owner, with Founder 1): show which cuts won; the client renews, upgrades or stops.
+5. **Onboard, day 1** (Founder 2): agree the source videos, page names and edit style.
+6. **First batch, days 1–3** (everyone clipping, equal shares; Founders 2 and 3 check each other's clips): the client approves clips and asks for changes.
+7. **Go live, day 3 on** (Founder 3 for pages, Founder 2 for the dashboard): pages post daily; the client's dashboard is live.
+8. **Review, day 30** (Founder 1, using Founder 2's report): show which cuts won; the client renews, upgrades or stops.
 9. **Every month after** (all): invoice, new batch, report; ask for a testimonial and referrals.
 
 ## Launch plan (3 weeks)
@@ -182,7 +181,7 @@ Everything is front-loaded: outreach starts on day 4, and by day 21 the goal is 
 1. **Days 1–2, decide and set up:** name, domain and handles; business email, WhatsApp Business, Calendly; partner term sheet signed; company registration and CA call started; tracker sheet live.
 2. **Days 2–3, sales kit and lists:** one-pager, 5-slide deck, one-page site, outreach templates; 100 scored creators each for the UK, UAE, Australia/New Zealand and Singapore; sample clips for the top 10 in each; 2 showcase pages posting daily.
 3. **Day 4, launch:** announce on the agency's Instagram, LinkedIn and X; the first outreach batch goes out.
-4. **Days 4–14, outreach:** 20 a day per founder by email and DM; WhatsApp follow-up within 24 hours of a reply; lists grow to 200–300 per market by day 10. Target: 10 calls by day 14.
+4. **Days 4–14, outreach:** 60 a day across all markets by email and DM; WhatsApp follow-up within 24 hours of a reply; lists grow to 200–300 per market by day 10. Target: 10 calls by day 14.
 5. **Days 8–21, close and deliver:** sign and invoice on the call; onboard in 1 day; first batch within 3 days; fix what breaks and write it into the playbook.
 6. **Days 15–21, push:** follow up every open lead; post the first client results as proof. Target: 1–2 paying clients.
 7. **Day 21, review:** close rate by market, prices, hours per founder; plan the next 3 weeks: editors and Phase 2 markets.
