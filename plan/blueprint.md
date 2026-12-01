@@ -59,32 +59,22 @@ Phase 1 is UAE, Australia/New Zealand and Singapore: English works there, and cr
 
 ## Team of 3
 
-Each founder owns one part of the business end to end.
+Each founder sells one Phase 1 market end to end, clips a share of every client's videos, and leads one function. Hours stay roughly equal as clients grow, instead of piling onto one person.
 
-| Role | Owns |
-| --- | --- |
-| Sales and growth | Creator lists, outreach, sales calls, pricing, client relationships |
-| Production | Clipping, edit styles, captions (including Arabic), quality checks |
-| Distribution and ops | Satellite pages, posting schedule, dashboard, monthly reports, invoices, tools |
-
-- One founder (or a freelancer) should be a native Arabic speaker before Phase 2.
-
-**Workload split**
-
-The three roles do not carry equal work. Production grows with every client, Sales peaks before the first client, and Ops stays steady.
-
-| Stage | Sales | Production | Ops |
+| | Founder 1 | Founder 2 | Founder 3 |
 | --- | --- | --- | --- |
-| Days 1–7, no clients | Heavy: lists, 60 messages a day, calls | Heavy on days 2–3 (60–90 sample clips for 30 creators), then light | Medium: setup, showcase pages, tracker |
-| 1–3 clients | Medium: follow-ups, day-30 reviews | Heavy: 120–360 clips a month per client | Medium: posting, dashboards, invoices |
-| 4+ clients | Medium | Over capacity without help | Medium |
+| Leads | Sales: templates, pricing, call script, tracker | Production: edit style, quality checks, freelancers, Arabic captions | Ops: pages, Buffer, dashboards, contracts, invoices |
+| Market owned: lists, 20 messages a day, calls, client contact | UAE | Australia, New Zealand | Singapore |
+| Share of clipping | 40% | 25%, plus checks every clip | 35% |
 
-Assumption to test: one clip takes 15–20 minutes to pick, cut and caption. That makes one Starter client 30–40 hours a month, so one full-time editor tops out at about 4 Starter clients.
+Why split it this way: one clip takes 15–20 minutes (assumption to test), so one Starter client is 30–40 hours of clipping a month. With a single Production founder, they top out at about 4 Starter clients while Sales goes quiet after closing.
 
-- Everyone clips. Production sets the style and checks every clip; Sales and Ops each take a fixed daily share once the first client signs.
-- Hire the first freelance editor at client 3, paid per clip.
-- Log hours per founder each week in the tracker; rebalance every week.
+- The clipping shares are a starting point. Ops work grows with clients, and Sales lead work is mostly up front.
+- Give the UAE to whoever speaks Arabic or has Gulf contacts.
+- Log hours each week in the tracker. If one founder runs 20% over the others two weeks running, move clips or a market.
+- First freelance editor at client 3, paid per clip; their clips come off everyone's share.
 - Equity and draws follow committed hours, not an automatic equal three-way split.
+- One founder (or a freelancer) should be a native Arabic speaker before Phase 2.
 
 ## Plans and pricing
 
@@ -169,16 +159,16 @@ Sign a short term sheet by day 2 and the full partner agreement before the first
 
 ## End-to-end client flow
 
-Every client moves through the same nine steps, each with one owner.
+Every client moves through the same nine steps, each with a named owner.
 
-1. **Find** (Sales): add the creator to the tracker and score them.
-2. **Reach** (Sales): email and DM with sample clips; follow up on WhatsApp.
-3. **Call** (Sales): 15-minute call; the creator picks a plan.
-4. **Sign and pay** (Ops): contract and first invoice; the first month is paid up front.
-5. **Onboard, day 1** (Production): agree the source videos, page names and edit style.
-6. **First batch, days 1–3** (Production): the client approves clips and asks for changes.
-7. **Go live, day 3 on** (Ops): pages post daily; the client's dashboard is live.
-8. **Review, day 30** (Sales): show which cuts won; the client renews, upgrades or stops.
+1. **Find** (market owner): add the creator to the tracker and score them.
+2. **Reach** (market owner): email and DM with sample clips; follow up on WhatsApp.
+3. **Call** (market owner): 15-minute call; the creator picks a plan.
+4. **Sign and pay** (Ops lead): contract and first invoice; the first month is paid up front.
+5. **Onboard, day 1** (market owner and Production lead): agree the source videos, page names and edit style.
+6. **First batch, days 1–3** (all three clip; Production lead checks): the client approves clips and asks for changes.
+7. **Go live, day 3 on** (Ops lead): pages post daily; the client's dashboard is live.
+8. **Review, day 30** (market owner): show which cuts won; the client renews, upgrades or stops.
 9. **Every month after** (all): invoice, new batch, report; ask for a testimonial and referrals.
 
 ## Launch plan (3 weeks)
