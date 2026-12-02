@@ -26,7 +26,7 @@ Most of the first 3 days goes on the lists and the sales kit.
 
 **Lists**
 
-- [ ] UK: 500 scored creators, UK-based, 100k–1M subscribers, weekly uploads, from business and money, podcasts and commentary, fitness and health, and education ([UK pricing and funnel](../plan/uk-pricing-and-funnel.md))
+- [ ] UK: 500 scored creators, UK-based, 50k–1M subscribers (about 340 at 100k–1M, the rest rising 50k–100k channels), weekly uploads, from business and money, podcasts and commentary, fitness and health, and education ([UK pricing and funnel](../plan/uk-pricing-and-funnel.md))
 - [ ] Middle East: the next 500 (UAE, Saudi Arabia and the Gulf)
 - [ ] Australia/New Zealand and Singapore: 100 each
     - Score each 1–5 on fit, size, upload rate and whether we have a contact

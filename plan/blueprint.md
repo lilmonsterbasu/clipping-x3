@@ -126,7 +126,7 @@ Pay-per-view clipping campaigns are a different buyer: clippers get $1–5 per 1
 
 Run the same outreach system in every market, with WhatsApp as the main follow-up channel.
 
-- UK first: 500 UK-based creators with 100k–1M subscribers and weekly uploads, from business and money, podcasts and commentary, fitness and health, and education ([UK pricing and funnel](uk-pricing-and-funnel.md)). The next 500 come from the Middle East.
+- UK first: 500 UK-based creators with 50k–1M subscribers (100k–1M first) and weekly uploads, from business and money, podcasts and commentary, fitness and health, and education ([UK pricing and funnel](uk-pricing-and-funnel.md)). The next 500 come from the Middle East.
 
 - Build a scored list of 200–300 creators per market: niche, size, and whether a business sits behind the channel.
 - Send 60 a day across all markets by email and Instagram DM, all from Founder 1, in the creator's morning.

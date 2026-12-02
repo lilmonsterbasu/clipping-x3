@@ -6,7 +6,8 @@ Decided 2 Dec 2026. Background: [UK niche study](../research/uk-niches.md) and [
 
 - **What we sell:** we cut a creator's long-form YouTube videos into clips and post them on Instagram pages we run for them.
 - **Creator:** UK-based, with an audience anywhere.
-- **Size:** 100k–1M YouTube subscribers.
+- **Size:** 100k–1M YouTube subscribers first. Only about 340 UK creators in that range fit and have a public contact, so the rest of the 500 are rising channels at 50k–100k. Pitch those Starter.
+- **Never pitch:** politically extreme or campaigning channels, religious-debate channels or conspiracy channels. Running their pages ties our brand to them.
 - **Activity:** weekly long-form uploads (4 or more in the last 30 days).
 - **Business:** none needed behind the channel.
 - **Niches, in order:**
@@ -22,7 +23,7 @@ Decided 2 Dec 2026. Background: [UK niche study](../research/uk-niches.md) and [
 
 | Plan | Clips a month | Pages | Price | Best for (assumption) |
 | --- | --- | --- | --- | --- |
-| Starter | 120 | 2 | £995 | 100k–300k subscribers |
+| Starter | 120 | 2 | £995 | 50k–300k subscribers |
 | Growth | 240 | 4 | £1,795 | 300k–1M subscribers |
 | Scale | 360+ | 6+ | £2,795+ | Several shows, or a podcast plus a solo channel |
 
