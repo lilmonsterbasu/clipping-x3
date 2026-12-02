@@ -26,7 +26,7 @@ Start with the pinned issue "Start here" (#14). Brand comes before everything el
 
 ## Set up by day 3, together
 
-- [ ] Edit style guide: cut length, hook style, caption font and placement, end card pointing to the creator's main channel
+- [ ] Edit style guide: cut length, hook style, caption font and placement, end card pointing to the creator's main channel. Rule from 2 Dec: every clip gets a real edit (a hook that adds context, on-screen text, and commentary or voiceover where it fits, not just subtitles and a credit) AND is posted as an Instagram Collab with the creator's own account whenever they accept. Never post a cut the creator has already posted. Instagram stops recommending pages that mostly repost ([research](../research/who-needs-clipping.md))
 - [ ] Caption templates for each clip type
 - [ ] Client dashboard template: clips posted, views and followers per page, top clips
 - [ ] Monthly client report template; Founder 1 uses it in the day-30 review

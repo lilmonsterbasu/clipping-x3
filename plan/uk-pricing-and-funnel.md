@@ -17,7 +17,8 @@ Decided 2 Dec 2026. Background: [UK niche study](../research/uk-niches.md) and [
   4. Education and self-improvement
 - **Creators who already post clips on Instagram:** keep them on the list, flagged, and pitch more pages and more volume.
 - **Contact:** a row counts if it has a public business email or an Instagram handle.
-- **This run:** 500 UK creators. The next 500 come from the Middle East (UAE, Saudi Arabia and the Gulf).
+- **This run:** 475 UK creators found. Only those who need clipping are pitched: 186 "pitch first" (Shorts under 40% of recent uploads, no clips channel or pay-per-view campaign) and 70 "pitch second". The other 219 are skipped: they already post lots of Shorts or run clips, or have no long-form uploads in 30 days.
+- **Next 500:** the Middle East has only 45 English-language creators who qualify ([count](../research/middle-east-pool.md)), so the rest come from Australia/New Zealand and Singapore.
 
 ## Prices (GBP a month, VAT not charged)
 
@@ -68,7 +69,7 @@ At 60 first touches a day, 500 UK creators take about 8–9 sending days if the 
 
 ## Rules that protect the funnel
 
-- **Instagram originality:** Instagram doesn't recommend pages that mostly repost. Every clip gets a real edit: its own hook, on-screen text and framing. Never post a clip the creator has already posted. This goes in the edit style guide (#1).
+- **Instagram originality (decided 2 Dec):** Instagram doesn't recommend pages that mostly repost, so every clip gets a real edit (a hook that adds context, on-screen text, and commentary or voiceover where it fits, not just subtitles and a credit) AND is posted as an Instagram Collab with the creator's own account whenever they accept. Never post a cut the creator has already posted. This goes in the edit style guide (#1).
 - **UK email rules:**
   - Under PECR, sole traders count as individuals, so cold marketing email to them needs care. Limited companies can be emailed with an opt-out.
   - Use only emails creators publish for business enquiries. Say who we are, add a one-line opt-out to every email and honour it the same day.

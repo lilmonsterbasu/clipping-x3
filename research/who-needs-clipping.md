@@ -43,7 +43,7 @@ Score 1–5:
 
 Pitch 4–5 first. Record the result of every call against the score, so we learn which signals actually predict a yes.
 
-## What this means for delivery (decision needed)
+## What this means for delivery (decided 2 Dec: both)
 
 To keep client pages recommendable, every clip needs one of these two:
 
