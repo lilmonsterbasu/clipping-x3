@@ -10,24 +10,29 @@ Everything that brings clients in, plus every client call. The full plan is in [
 - Call script and outreach templates
 - The agency's own social posts
 - Every client call: sales, onboarding, day-30 reviews, renewals
-- Company setup: term sheet, registration, CA, payments. The plan doesn't assign these yet; they sit here until you decide otherwise.
 
-## Days 1–2: set up
+Company setup (term sheet, registration, CA call, payment route) is not part of the 3 weeks.
 
-- [ ] Partner term sheet signed by all three by day 2: equity, vesting, roles, hours, exit
-- [ ] Company registration started (LLP or private limited); business bank account applied for
-- [ ] CA call: GST, LUT, and how to invoice before registration is done
-- [ ] A way to take USD payments, agreed with the CA (Stripe, Wise or PayPal)
-- [ ] Approve the brand name by the end of day 1 (#9)
-- [ ] Business email, WhatsApp Business number, 15-minute Calendly call; send the Calendly link to Rahul and Anurag for the landing page (#11)
+## Days 1–3: tools, lists and sales kit
+
+Most of the first 3 days goes on the lists and the sales kit.
+
+**Tools (day 1)**
+
+- [ ] Business email
+- [ ] WhatsApp Business number
+- [ ] 15-minute Calendly call; send the link to Rahul and Anurag for the landing page (#11)
 - [ ] Tracker sheet: creator lists, outreach log, replies, calls, clients, weekly hours; Apps Script for scheduled email sends
 
-## Days 2–3: lists and sales kit
+**Lists**
 
 - [ ] 100 scored creators each for the UK, UAE, Australia/New Zealand and Singapore (400 in all)
     - Score each on niche, size, and whether a business sits behind the channel (courses, coaching, community, sponsors)
     - Skip creators with millions of followers
 - [ ] Pick the top 10 per market and choose the video for their sample clips
+
+**Sales kit**
+
 - [ ] Outreach templates in English: first email, Instagram DM, LinkedIn message, WhatsApp follow-up
 - [ ] 15-minute call script that ends by asking for a yes on the call
 - [ ] Review the pitch deck (#12) and one-pager (#13) before they go out

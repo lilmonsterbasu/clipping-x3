@@ -6,14 +6,7 @@ A 3-person clipping and satellite-page agency, selling to creators in the UK, th
 
 ## Set up now (days 1–3)
 
-Done by day 3, so outreach starts on day 4. Company registration and GST take longer: start them on day 1 and sell while they run.
-
-**Company**
-
-- [ ] Partner term sheet signed by day 2 (equity, vesting, roles, hours, exit); full agreement before the first client pays
-- [ ] Company registration started (LLP or private limited); business bank account applied for
-- [ ] CA call held: GST, LUT, and how to invoice before registration is done
-- [ ] A way to take USD payments, agreed with the CA (Stripe, Wise or PayPal)
+Done by day 3, so outreach starts on day 4. Company setup (term sheet, registration, CA call, payment route) is not part of the 3 weeks.
 
 **Brand and sales**
 
@@ -79,7 +72,7 @@ Clipping is the biggest job: one clip takes 15–20 minutes (assumption to test)
 - Founder 1 can cover every market alone because email sends run from the tracker's Apps Script.
 - Every client call is Founder 1's: sales, onboarding, day-30 reviews and renewals.
 - Log hours each week in the tracker. If Founder 2 or 3 runs 20% over the other two weeks running, the next new client goes to the other one.
-- Equity reflects committed hours and experience, not an automatic equal three-way split. Agree it in the term sheet by day 2.
+- Equity reflects committed hours and experience, not an automatic equal three-way split. Agree it after the 3 weeks.
 
 ## Plans and pricing
 
@@ -153,7 +146,7 @@ A low-cost stack the team can set up in one week.
 
 ## Money, legal and the partner agreement
 
-Sign a short term sheet by day 2 and the full partner agreement before the first client pays.
+Not part of the 3 weeks. Settle these after day 21.
 
 - **Partner agreement:** equity split, vesting, hours each founder commits, who decides what, and how a founder exits or is bought out. Weight equity by hours committed and who is full time, not equal thirds by default; vest over 4 years with a 1-year cliff.
 - **Company:** register where the founders live (in India, an LLP or private limited). Check GST on exported services (LUT) with a CA. Consider a UAE free-zone licence once Gulf revenue is steady.
@@ -178,7 +171,7 @@ Every client moves through the same nine steps, each with a named owner.
 
 Everything is front-loaded: outreach starts on day 4, and by day 21 the goal is 10 sales calls, 1–2 paying clients and a first read on which market closes best.
 
-1. **Days 1–2, decide and set up:** name, domain and handles; business email, WhatsApp Business, Calendly; partner term sheet signed; company registration and CA call started; tracker sheet live.
+1. **Days 1–2, decide and set up:** name, domain and handles; business email, WhatsApp Business, Calendly; tracker sheet live.
 2. **Days 2–3, sales kit and lists:** one-pager, 5-slide deck, one-page site, outreach templates; 100 scored creators each for the UK, UAE, Australia/New Zealand and Singapore; sample clips for the top 10 in each; 2 showcase pages posting daily.
 3. **Day 4, launch:** announce on the agency's X, Instagram, Facebook and LinkedIn; the first outreach batch goes out.
 4. **Days 4–14, outreach:** 60 a day across all markets by email and DM; WhatsApp follow-up within 24 hours of a reply; lists grow to 200–300 per market by day 10. Target: 10 calls by day 14.
@@ -192,3 +185,4 @@ Everything is front-loaded: outreach starts on day 4, and by day 21 the goal is 
 - [ ] Equity split, and who works full time
 - [ ] Which market goes first if only one can
 - [ ] Final prices after the first 10 calls
+- [ ] How to take the first client's payment before the company is registered (needed by day 8)

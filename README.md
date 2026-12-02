@@ -29,7 +29,7 @@ To start: `git clone https://github.com/lilmonsterbasu/clipping-x3.git`, open yo
 
 - All plan sections are agreed.
 - Prices are untested. The first 10 calls test them (see Pricing study).
-- Next: brand name with domain and handle checks, partner term sheet, outreach templates, creator lists for the UK, UAE, AU/NZ and Singapore.
+- Next: brand name with domain and handle checks, outreach templates, creator lists for the UK, UAE, AU/NZ and Singapore.
 
 ## License
 
