@@ -8,6 +8,7 @@ Plan for a 3-person clipping and satellite-page agency selling to creators in th
 - [plan/uk-pricing-and-funnel.md](plan/uk-pricing-and-funnel.md): who we pitch in the UK, GBP prices and the outreach funnel.
 - [research/uk-niches.md](research/uk-niches.md) and [research/uk-pricing.md](research/uk-pricing.md): the research behind it.
 - [research/who-needs-clipping.md](research/who-needs-clipping.md): which creators need clipping, and Instagram's originality rule.
+- [research/middle-east-pool.md](research/middle-east-pool.md): direct count of English-language creators in the UAE and Saudi Arabia (45 found, not 500).
 
 ## Team
 
