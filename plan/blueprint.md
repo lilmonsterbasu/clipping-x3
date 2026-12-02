@@ -85,7 +85,8 @@ Three plans: full price in Phase 1 markets, a lower price in Phase 2–3 markets
 | Scale | 360+ | 6+ | $3,999+ | $1,899+ |
 
 - These are starting prices to test on the first 10 sales calls, not researched market rates. Adjust after that.
-- Bill in USD; offer GBP, AED, AUD or SGD invoices on request.
+- UK: quote and invoice in GBP at £995 / £1,795 / £2,795+, no VAT charged ([UK pricing and funnel](uk-pricing-and-funnel.md)).
+- Other markets: bill in USD; offer AED, AUD or SGD invoices on request.
 
 ## Pricing study
 
@@ -112,7 +113,7 @@ Pay-per-view clipping campaigns are a different buyer: clippers get $1–5 per 1
 - Margin check: Indian freelancers quote ₹1,000–3,000 per short video ([Fueler](https://www.fueler.io/blog/freelance-video-editing-rates-india-vs-global-market), for 2–5 minute edits). At about ₹88 to $1 (assumption; check the day's rate), ₹1,000 is $11, nearly all of the $12.50 we earn per Starter clip.
 - For about 60% gross margin, a clip must cost under $5 (about ₹440) all in. Founders do all the clipping, so the real cost is founder time: track minutes per clip and use AI clip tools to keep it down.
 - The Phase 2–3 column does not work as written: $699 for 120 clips is $5.80 a clip, so a clip must cost under $2.30. Cut clip counts in that column rather than the price. Test before Phase 2.
-- No reliable AED or AUD monthly package prices were found, and UK prices are not checked yet. Ask every Phase 1 call what they pay for editing now, and log it in the tracker.
+- No reliable AED or AUD monthly package prices were found. UK prices were checked on 2 Dec 2026 ([UK pricing study](../research/uk-pricing.md)): UK rivals sell 8–30 clips for £299–1,000 a month. Ask every Phase 1 call what they pay for editing now, and log it in the tracker.
 
 **Test on the first 10 calls**
 
@@ -124,6 +125,8 @@ Pay-per-view clipping campaigns are a different buyer: clippers get $1–5 per 1
 ## Getting clients
 
 Run the same outreach system in every market, with WhatsApp as the main follow-up channel.
+
+- UK first: 500 UK-based creators with 100k–1M subscribers and weekly uploads, from business and money, podcasts and commentary, fitness and health, and education ([UK pricing and funnel](uk-pricing-and-funnel.md)). The next 500 come from the Middle East.
 
 - Build a scored list of 200–300 creators per market: niche, size, and whether a business sits behind the channel.
 - Send 60 a day across all markets by email and Instagram DM, all from Founder 1, in the creator's morning.
@@ -172,7 +175,7 @@ Every client moves through the same nine steps, each with a named owner.
 Everything is front-loaded: outreach starts on day 4, and by day 21 the goal is 10 sales calls, 1–2 paying clients and a first read on which market closes best.
 
 1. **Days 1–2, decide and set up:** name, domain and handles; business email, WhatsApp Business, Calendly; tracker sheet live.
-2. **Days 2–3, sales kit and lists:** one-pager, 5-slide deck, one-page site, outreach templates; 100 scored creators each for the UK, UAE, Australia/New Zealand and Singapore; sample clips for the top 10 in each; 2 showcase pages posting daily.
+2. **Days 2–3, sales kit and lists:** one-pager, 5-slide deck, one-page site, outreach templates; 500 scored UK creators first, then the Middle East (500), Australia/New Zealand and Singapore (100 each); sample clips for the top-scored creators; 2 showcase pages posting daily.
 3. **Day 4, launch:** announce on the agency's X, Instagram, Facebook and LinkedIn; the first outreach batch goes out.
 4. **Days 4–14, outreach:** 60 a day across all markets by email and DM; WhatsApp follow-up within 24 hours of a reply; lists grow to 200–300 per market by day 10. Target: 10 calls by day 14.
 5. **Days 8–21, close and deliver:** sign and invoice on the call; onboard in 1 day; first batch within 3 days; fix what breaks and write it into the playbook.

@@ -26,9 +26,10 @@ Most of the first 3 days goes on the lists and the sales kit.
 
 **Lists**
 
-- [ ] 100 scored creators each for the UK, UAE, Australia/New Zealand and Singapore (400 in all)
-    - Score each on niche, size, and whether a business sits behind the channel (courses, coaching, community, sponsors)
-    - Skip creators with millions of followers
+- [ ] UK: 500 scored creators, UK-based, 100k–1M subscribers, weekly uploads, from business and money, podcasts and commentary, fitness and health, and education ([UK pricing and funnel](../plan/uk-pricing-and-funnel.md))
+- [ ] Middle East: the next 500 (UAE, Saudi Arabia and the Gulf)
+- [ ] Australia/New Zealand and Singapore: 100 each
+    - Score each 1–5 on fit, size, upload rate and whether we have a contact
 - [ ] Pick the top 10 per market and choose the video for their sample clips
 
 **Sales kit**
@@ -36,7 +37,7 @@ Most of the first 3 days goes on the lists and the sales kit.
 - [ ] Outreach templates in English: first email, Instagram DM, LinkedIn message, WhatsApp follow-up
 - [ ] 15-minute call script that ends by asking for a yes on the call
 - [ ] Review the pitch deck (#12) and one-pager (#13) before they go out
-- [ ] Opening prices set: Starter $1,499, Growth $2,499, Scale $3,999+ (USD a month)
+- [ ] Opening prices: UK £995 / £1,795 / £2,795+ (GBP a month); other markets $1,499 / $2,499 / $3,999+ (USD a month)
 
 ## Day 4: launch
 
@@ -67,8 +68,8 @@ Send in the creator's morning. Schedule emails from the tracker; for the AU/NZ m
 - Run every call and ask for a yes on the call
 - Price test:
     - Calls 1–5: quote list prices and log each reaction
-    - If 3 of 5 balk at price: offer Starter as 90 clips for $1,199 on calls 6–10
-    - If 4 of 5 accept without pushback: quote Starter at $1,799 on calls 6–10
+    - If 3 of 5 balk at price: offer Starter as 90 clips for $1,199 (UK: £795) on calls 6–10
+    - If 4 of 5 accept without pushback: quote Starter at $1,799 (UK: £1,195) on calls 6–10
 - After the client signs, hand them to the delivery lead (Rahul or Anurag) for the contract and invoice
 - Onboarding call on day 1 after payment: agree the source videos, page names and edit style
 - **Target: 1–2 paying clients by day 21**

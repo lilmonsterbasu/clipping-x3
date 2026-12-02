@@ -5,6 +5,8 @@ Plan for a 3-person clipping and satellite-page agency selling to creators in th
 ## What's here
 
 - [plan/blueprint.md](plan/blueprint.md): the full plan, covering the model, markets, team and workload split, plans and pricing, pricing study, getting clients, tools, money and legal, client flow, 3-week launch plan and open decisions.
+- [plan/uk-pricing-and-funnel.md](plan/uk-pricing-and-funnel.md): who we pitch in the UK, GBP prices and the outreach funnel.
+- [research/uk-niches.md](research/uk-niches.md) and [research/uk-pricing.md](research/uk-pricing.md): the research behind it.
 
 ## Team
 
