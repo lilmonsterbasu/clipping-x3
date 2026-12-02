@@ -9,6 +9,7 @@ Plan for a 3-person clipping and satellite-page agency selling to creators in th
 - [research/uk-niches.md](research/uk-niches.md) and [research/uk-pricing.md](research/uk-pricing.md): the research behind it.
 - [research/who-needs-clipping.md](research/who-needs-clipping.md): which creators need clipping, and Instagram's originality rule.
 - [research/middle-east-pool.md](research/middle-east-pool.md): direct count of English-language creators in the UAE and Saudi Arabia (45 found, not 500).
+- [research/can-they-pay.md](research/can-they-pay.md): how the 1,000-creator list is filtered (can pay $3,000+/month, needs clipping, 50k–5M, English, all markets).
 
 ## Team
 
